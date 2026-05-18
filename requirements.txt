@@ -1,0 +1,1 @@
+# IntelScope has zero external dependencies - only Python 3.8+ standard library is required.
